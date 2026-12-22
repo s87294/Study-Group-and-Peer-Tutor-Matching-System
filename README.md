@@ -2,11 +2,6 @@
 
 # UMT Campus Study Buddy, Navigation & Past Year Repository System
 
-![Project](https://img.shields.io/badge/Project-Apex%20Code-blue)
-![Course](https://img.shields.io/badge/Course-CSF3143-green)
-![Status](https://img.shields.io/badge/Status-System%20Design-orange)
-![University](https://img.shields.io/badge/University-UMT-purple)
-
 **Team:** Apex Code  
 **Course:** CSF3143 – Basics of Software Engineering  
 **University:** Universiti Malaysia Terengganu (UMT)  
