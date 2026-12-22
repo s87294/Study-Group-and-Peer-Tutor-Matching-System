@@ -7,26 +7,6 @@
 
 ---
 
-## Table of Contents
-
-- [Project Overview](#project-overview)
-- [Problem Statement](#problem-statement)
-- [Project Objectives](#project-objectives)
-- [System Modules](#system-modules)
-- [Target Users](#target-users)
-- [Functional Requirements](#functional-requirements)
-- [Non-Functional Requirements](#non-functional-requirements)
-- [System Architecture](#system-architecture)
-- [System Design](#system-design)
-- [Requirements Gathering](#requirements-gathering)
-- [Software Development Approach](#software-development-approach)
-- [Team Members](#team-members)
-- [Project Documentation](#project-documentation)
-- [Repository Structure](#repository-structure)
-- [Project Progress](#project-progress)
-- [Expected Benefits](#expected-benefits)
-
----
 
 ## Project Overview
 
