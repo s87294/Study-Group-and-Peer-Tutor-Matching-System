@@ -273,25 +273,6 @@ Apex-Code/
 
 ---
 
-## Project Progress
-
-- [x] Project topic selection
-- [x] Stakeholder identification
-- [x] Requirements gathering
-- [x] Functional requirements
-- [x] Non-functional requirements
-- [x] Milestone 1 submission
-- [x] Milestone 2 submission
-- [x] Updated system design
-- [x] Survey data collection
-- [x] User interface wireframes
-- [ ] Resolve outstanding verification-role inconsistencies
-- [ ] Final report review and submission
-- [ ] Project presentation
-- [ ] Future implementation and validation, if required
-
----
-
 ## Expected Benefits
 
 The proposed system aims to provide the following benefits:
@@ -305,17 +286,7 @@ The proposed system aims to provide the following benefits:
 
 These benefits are expected outcomes and have not yet been validated through implementation or testing.
 
----
 
-## Acknowledgement
-
-The Apex Code team would like to express its appreciation to the course lecturer, survey participants and team members for their guidance, feedback and contributions throughout the project.
-
----
-
-**Developed and documented by Apex Code**
-
-**CSF3143 – Basics of Software Engineering**
 
 **Faculty of Computer Science and Mathematics**
 
