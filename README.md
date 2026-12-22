@@ -1,47 +1,52 @@
 
+
 # UMT Campus Study Buddy, Navigation & Past Year Repository System
 
-> **Apex Code** | CSF3143 – Basics of Software Engineering  
-> Universiti Malaysia Terengganu (UMT)  
-> Semester 1, Academic Session 2026/2027
+![Project](https://img.shields.io/badge/Project-Apex%20Code-blue)
+![Course](https://img.shields.io/badge/Course-CSF3143-green)
+![Status](https://img.shields.io/badge/Status-System%20Design-orange)
+![University](https://img.shields.io/badge/University-UMT-purple)
+
+**Team:** Apex Code  
+**Course:** CSF3143 – Basics of Software Engineering  
+**University:** Universiti Malaysia Terengganu (UMT)  
+**Academic Session:** 2026/2027 (Semester 1)  
+**Course Lecturer:** Dr. Wiwied Virgiyanti
 
 ---
 
-
 ## Project Overview
 
-The **UMT Campus Study Buddy, Navigation & Past Year Repository System** is a proposed integrated academic support platform designed primarily for students of the Faculty of Computer Science and Mathematics (FSKM) at Universiti Malaysia Terengganu (UMT).
+The **UMT Campus Study Buddy, Navigation & Past Year Repository System** is a proposed integrated academic support platform designed primarily for FSKM students at Universiti Malaysia Terengganu (UMT).
 
-The system combines peer matching, study activity tracking, interactive campus navigation and access to past year examination papers into a centralized and responsive platform.
+The system combines four essential academic support modules into a centralized platform to enhance student collaboration, academic organization, campus navigation and accessibility to examination resources.
 
-It aims to enhance academic collaboration, improve study management and provide convenient access to educational resources.
-
-> **Project Status:** Requirements Analysis and System Design.
+> **Project Status:** Requirements Analysis and System Design.  
+> The system interfaces represent proposed functionality rather than a fully implemented application.
 
 ---
 
 ## Problem Statement
 
-FSKM students may encounter several challenges throughout their academic studies:
+FSKM students may encounter several challenges during their academic studies:
 
-- Difficulty finding suitable study partners.
+- Difficulty finding suitable study partners with similar academic interests.
 - Inefficient management of study schedules and academic progress.
-- Difficulty locating lecture halls, laboratories, libraries and study spaces.
-- Difficulty accessing relevant past year examination papers.
-- Academic resources scattered across multiple platforms.
-- Missing or incomplete examination paper information.
+- Difficulty locating lecture halls, laboratories and study spaces.
+- Past year examination papers scattered across different platforms.
+- Missing examination papers and incomplete document information.
 
-The proposed system addresses these challenges by integrating essential academic support services into a single platform.
+The proposed system aims to address these challenges through a centralized academic support platform.
 
 ---
 
 ## Project Objectives
 
-1. Develop a proposed smart peer-matching system based on students' academic interests and preferences.
-2. Support the scheduling and tracking of study activities.
-3. Provide interactive campus navigation and location guidance.
-4. Establish a centralized past year examination paper repository.
-5. Design a responsive, secure and user-friendly interface.
+1. Provide smart peer matching based on academic interests and study preferences.
+2. Support study scheduling, activity tracking and academic progress monitoring.
+3. Improve campus navigation through interactive mapping and location guidance.
+4. Establish a structured and searchable past year examination paper repository.
+5. Design a responsive, secure and user-friendly academic support platform.
 
 ---
 
@@ -49,18 +54,19 @@ The proposed system addresses these challenges by integrating essential academic
 
 | Module | Description |
 |--------|-------------|
-| Smart Match Notification Alerts | Matches students based on shared courses and study topics and provides peer-match notifications. |
-| Study and Activity Tracking | Supports study scheduling, group meetups, activity history and academic progress tracking. |
-| Campus Mapping and Location | Provides campus facility searches, location pins, route guidance and optional location sharing. |
-| Past Year Paper Repository | Supports searching, filtering, previewing, downloading and authorized uploading of examination papers. |
+| Smart Match Notification Alerts | Matches compatible students and provides notifications based on academic interests and preferences. |
+| Campus Mapping and Location | Enables campus location searches, location pins, route guidance and optional location sharing. |
+| Study and Activity Tracking | Supports study sessions, group meetups, activity logging and academic progress monitoring. |
+| Past Year Paper Repository | Supports searching, filtering, previewing, downloading, uploading and verification of examination papers. |
 
 ---
 
 ## Target Users
 
-### Primary Users
+### Primary Stakeholders
 
-- Faculty of Computer Science and Mathematics (FSKM) students.
+- FSKM undergraduate students.
+- Student peers and study group members.
 
 ### Supporting Stakeholders
 
@@ -68,33 +74,83 @@ The proposed system addresses these challenges by integrating essential academic
 - Course Lecturers.
 - Academic Advisors.
 
-The exact authorization and reviewer roles for examination paper verification remain subject to team confirmation due to differences between the written specifications and use case diagram in Milestone 2.
+The exact authorization and verification roles remain subject to confirmation due to differences between the written use case specifications and the UML diagram in Milestone 2.
+
+---
+
+## Requirements Gathering
+
+Requirements were gathered through a Google Forms questionnaire involving **20 respondents who identified themselves as FSKM students**.
+
+### Survey Findings
+
+| Survey Finding | Respondents | Percentage |
+|----------------|-------------|------------|
+| Sometimes look for study partners | 11/20 | 55% |
+| Prefer matching by study topic or past examination paper | 12/20 | 60% |
+| Rated instant match alerts 4 or 5 out of 5 | 17/20 | 85% |
+| Would use group meetup check-in | 15/20 | 75% |
+| Sometimes or often experience campus navigation difficulties | 16/20 | 80% |
+| Comfortable with optional location sharing | 17/20 | 85% |
+| Reported missing recent examination semesters | 9/20 | 45% |
+| Preferred PDF preview functionality | 8/20 | 40% |
+
+### Survey Limitations
+
+The findings reflect the opinions of the 20 participating respondents and may not represent the entire FSKM or UMT student population.
+
+---
+
+## SWOT Analysis
+
+| Strengths | Weaknesses |
+|-----------|------------|
+| Integrates four academic support modules into one platform. | Requires accurate and regularly updated information. |
+| Supports student collaboration and academic organization. | Limited initial survey sample. |
+| Provides centralized academic resources. | Depends on reliable campus and repository data. |
+
+| Opportunities | Threats |
+|---------------|---------|
+| Improve collaboration among FSKM students. | Location privacy concerns. |
+| Enhance accessibility to academic resources. | Outdated or inaccurate repository files. |
+| Support more organized study activities. | Potential security and data protection risks. |
 
 ---
 
 ## Functional Requirements
 
-| ID | Functional Requirement | Use Case | Interface |
-|----|------------------------|----------|-----------|
-| FR-01 | User authentication and academic profile setup. | UC-01 | UI-01 |
-| FR-02 | Schedule, log and track study activities and academic progress. | UC-02 | UI-04 |
-| FR-03 | Search, pin and view directions to campus facilities. | UC-03 | UI-03 |
-| FR-04 | Match compatible students and provide notification alerts. | UC-04 | UI-02 |
-| FR-05 | Search, filter, preview and download past year examination papers. | UC-05 | UI-05 |
-| FR-06 | Support authorized paper uploading, metadata tagging and verification. | UC-06, UC-07 | UI-05 |
+The following requirements follow the updated Milestone 1 numbering provisionally.
 
+| ID | Functional Requirement |
+|----|------------------------|
+| FR-01 | The system shall allow students to register and log in using their account credentials. |
+| FR-02 | The system shall allow students to create and manage their academic profiles. |
+| FR-03 | The system shall provide campus mapping and location-sharing functionality. |
+| FR-04 | The system shall match students based on relevant academic interests and study preferences. |
+| FR-05 | The system shall allow students to record and monitor their study activities. |
+| FR-06 | The system shall provide a past year paper repository with uploading, searching and verification functionality. |
 ---
 
 ## Non-Functional Requirements
 
-| ID | Attribute | Proposed Requirement |
-|----|-----------|----------------------|
-| NFR-01 | Performance | Match notifications within 3 seconds and campus map tiles loaded within 2 seconds. |
-| NFR-02 | Security | Opt-in location sharing and encrypted authentication data. |
-| NFR-03 | Reliability | 99.5% uptime target for the repository and tracking services. |
-| NFR-04 | Usability | Responsive interfaces for mobile phones and laptops. |
+| ID | Attribute | Updated Requirement |
+|----|-----------|---------------------|
+| NFR-01 | Usability | The system should provide a simple and user-friendly interface. |
+| NFR-02 | Performance | The system should respond to user requests within a reasonable time. |
+| NFR-03 | Security | The system should protect users' personal information and account credentials. |
+| NFR-04 | Reliability | The system should provide consistent access to its main functionalities. |
 
-These requirements represent proposed system targets rather than verified performance results.
+### Proposed Measurable Targets
+
+The original Milestone 1 included the following measurable targets, which remain subject to confirmation:
+
+- Responsive interfaces for mobile phones and laptops.
+- Match notifications delivered within 3 seconds.
+- Campus map tiles loaded within 2 seconds.
+- Opt-in location sharing and protected authentication data.
+- 99.5% uptime target for the repository and tracking services.
+
+These targets have not yet been verified through implementation or testing.
 
 ---
 
@@ -106,9 +162,9 @@ The proposed system adopts a layered architecture.
 flowchart TD
     A[FSKM Students] --> B[Presentation Layer]
     B --> C[Application Service Layer]
-    C --> D[Smart Match Notification]
-    C --> E[Study and Activity Tracking]
-    C --> F[Campus Mapping and Location]
+    C --> D[Smart Match Notification Alerts]
+    C --> E[Campus Mapping and Location]
+    C --> F[Study and Activity Tracking]
     C --> G[Past Year Paper Repository]
     D --> H[Data Layer]
     E --> H
@@ -118,12 +174,12 @@ flowchart TD
 
 ### Architecture Layers
 
-- **Presentation Layer:** Responsive user interfaces.
-- **Application Service Layer:** Authentication, processing, matching, notifications and validation.
+- **Presentation Layer:** Responsive student-facing interfaces.
+- **Application Service Layer:** Authentication, validation, notifications and processing.
 - **Module Layer:** Four main academic support modules.
-- **Data Layer:** Storage of student profiles, study records, campus information and examination paper metadata.
+- **Data Layer:** Student profiles, study activity records, campus information and examination paper metadata.
 
-The implementation technology stack has not yet been established in the project documentation.
+The implementation technology stack has not yet been finalized.
 
 ---
 
@@ -131,7 +187,7 @@ The implementation technology stack has not yet been established in the project 
 
 The updated Milestone 2 contains seven use cases and five user interface designs.
 
-### Use Cases
+### Use Case Specifications
 
 | ID | Use Case |
 |----|----------|
@@ -153,35 +209,11 @@ The updated Milestone 2 contains seven use cases and five user interface designs
 | UI-04 | Study and Activity Tracking |
 | UI-05 | Past Year Paper Repository |
 
-The original wireframes are available in the System Design (Study Buddy) archive.
-
----
-
-## Requirements Gathering
-
-Requirements were gathered through a Google Forms questionnaire completed by 20 respondents who identified themselves as FSKM students.
-
-### Survey Findings
-
-| Survey Finding | Responses | Percentage |
-|----------------|-----------|------------|
-| Rated instant match alerts 4 or 5 out of 5 | 17/20 | 85% |
-| Preferred matching by topic or past examination paper | 12/20 | 60% |
-| Would use group meetup check-in | 15/20 | 75% |
-| Sometimes or often experienced campus navigation difficulties | 16/20 | 80% |
-| Would share location if disabled by default | 17/20 | 85% |
-| Reported missing recent examination semesters | 9/20 | 45% |
-| Preferred PDF preview before downloading | 8/20 | 40% |
-
-The survey findings were used to support requirements identification and system design.
-
-These results represent the survey sample and should not be generalized to the entire UMT student population.
-
 ---
 
 ## Software Development Approach
 
-The proposed project follows an **Iterative and Incremental Development Model**.
+The proposed system follows an **Iterative and Incremental Development Model**.
 
 ```mermaid
 flowchart LR
@@ -200,17 +232,14 @@ flowchart LR
 4. Verification and Validation
 5. Evaluation and Refinement
 
-GitHub is used as the intended collaboration platform for version control, documentation, issue tracking and recording individual contributions.
-
----
 
 ## Team Members
 
 **Team Name: Apex Code**
 
-| Name | Role | Module Responsibility |
-|------|------|-----------------------|
-| Sabrina Balqis Binti Muhammad Danial Guna | Team Leader | Smart Match Notification Alerts and Academic Profile Setup |
+| Name | Role | Assigned Module |
+|------|------|-----------------|
+| Sabrina Balqis Binti Muhammad Danial Guna | Team Leader | Smart Match Notification Alerts |
 | Amierah Humairah Binti Mohd Zairy | Member | Campus Mapping and Location |
 | Diwashri A/P Jayabalan | Member | Study and Activity Tracking |
 | Siti Nursyifa Humaira Binti Huzeir | Member | Past Year Paper Repository |
@@ -219,58 +248,49 @@ GitHub is used as the intended collaboration platform for version control, docum
 
 ## Project Documentation
 
-| Document | Description |
-|----------|-------------|
-| Milestone 1 | Stakeholder identification, functional requirements, non-functional requirements and initial system analysis. |
-| Milestone 2 | Updated use case diagram, use case specifications and interface designs. |
-| Survey Evidence | Google Forms questionnaire and student requirements analysis. |
-| System Design | Five original user interface wireframes. |
-| Final Report | Consolidated project background, requirements, system design and supporting evidence. |
+| Document | Description | File |
+|----------|-------------|------|
+| Updated Milestone 1 | Project background, stakeholder analysis, survey findings, SWOT analysis and requirements. | [View PDF](./Milestone%201-Apex%20Code%20.pdf) |
+| Updated Milestone 2 | Use case diagram, specifications and interface designs. | [View PDF](./Milestone%202-Apex%20Code%20.pdf) |
+| System Design | Five original user interface wireframes. | [View ZIP](./System%20Design%20%28Study%20Buddy%29.zip) |
+| Survey Evidence | Google Forms questionnaire and survey analysis. | Survey summary provided above. |
+| Final Report | Consolidated project documentation and supporting evidence. | Working revision. |
 
 ---
 
 ## Repository Structure
 
-Suggested repository organization:
+Current repository organization:
 
 ```text
-Apex-Code/
+Study-Group-and-Peer-Tutor-Matching-System/
 │
 ├── README.md
-│
-├── docs/
-│   ├── milestone-1/
-│   ├── milestone-2/
-│   └── final-report/
-│
-├── designs/
-│   ├── use-case-diagram/
-│   └── wireframes/
-│
-└── evidence/
-    └── survey-summary/
+├── Milestone 1-Apex Code .pdf
+├── Milestone 2-Apex Code .pdf
+├── System Design (Study Buddy).zip
+└── UMT Campus Study Buddy, Navigation & Past Year Repository Survey (CSF3143) - Google Forms.pdf
 ```
-
----
 
 ## Expected Benefits
 
-The proposed system aims to provide the following benefits:
+The proposed system aims to deliver the following benefits:
 
-- Improved academic collaboration.
-- Easier identification of suitable study partners.
-- Better study planning and progress management.
-- Improved campus navigation.
+- Improved academic collaboration among FSKM students.
+- Easier identification of compatible study partners.
+- More organized study schedules and activities.
+- Improved accessibility to campus facilities.
 - Convenient access to past year examination papers.
-- A centralized academic support platform for FSKM students.
+- Centralized academic support services.
+- Improved academic resource management.
 
-These benefits are expected outcomes and have not yet been validated through implementation or testing.
+These are intended outcomes and have not yet been validated through implementation or testing.
+
+---
+
+## Acknowledgement
+
+The Apex Code team would like to express its appreciation to Dr. Wiwied Virgiyanti, survey respondents and team members for their guidance, valuable feedback and contributions throughout this project.
 
 
-
-**Faculty of Computer Science and Mathematics**
-
-**Universiti Malaysia Terengganu**
-
-**Academic Session 2026/2027**
 
