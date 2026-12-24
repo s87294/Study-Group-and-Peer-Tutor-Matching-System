@@ -247,7 +247,7 @@ flowchart LR
 |----------|-------------|------|
 | Updated Milestone 1 | Project background, stakeholder analysis, survey findings, SWOT analysis and requirements. | [View PDF](./Milestone%201-Apex%20Code%20.pdf) |
 | Updated Milestone 2 | Use case diagram, specifications and interface designs. | [View PDF](./Milestone%202-Apex%20Code%20.pdf) |
-| System Design | Five original user interface wireframes. | [View ZIP](./System%20Design%20%28Study%20Buddy%29.zip) |
+| System Design | Five original user interface wireframes. 
 | Survey Evidence | Google Forms questionnaire and survey analysis. | Survey summary provided above. |
 | Final Report | Consolidated project documentation and supporting evidence. | Working revision. |
 
