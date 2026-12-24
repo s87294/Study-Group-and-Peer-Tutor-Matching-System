@@ -263,7 +263,7 @@ Study-Group-and-Peer-Tutor-Matching-System/
 ├── README.md
 ├── Milestone 1-Apex Code .pdf
 ├── Milestone 2-Apex Code .pdf
-├── System Design (Study Buddy).zip
+├── System Design (Study Buddy).pdf
 └── UMT Campus Study Buddy, Navigation & Past Year Repository Survey (CSF3143) - Google Forms.pdf
 ```
 
